@@ -1,0 +1,25 @@
+.choice{position:relative;max-width:100%;border-radius:9px;align-items:stretch;vertical-align:middle}
+.field .choice{max-width:64%}
+.choice-native{display:none!important}
+.choice-button{display:inline-flex;align-items:center;justify-content:space-between;gap:12px;width:100%;max-width:100%;min-height:34px;padding:6px 10px 6px 12px;border:1px solid #d9deed52;border-radius:9px;color:#ffedf4;background:linear-gradient(132deg,#7f8caa32,#2b3144a6);box-shadow:inset 0 1px 0 #fff2,0 2px 6px #2414281c;text-align:left;font-size:12px;font-weight:520;line-height:1.35}
+.choice-button:hover,.choice-button[aria-expanded="true"]{border-color:#dabfbb9e;background:linear-gradient(134deg,#8f82994d,#444557a8)}
+.field .choice-value,.choice-value{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;flex:1}
+.choice-button .ic{font-size:12px;opacity:.87;transition:transform .14s}
+.choice-button[aria-expanded="true"] .ic{transform:rotate(180deg)}
+.glass-options{position:fixed;z-index:100;overflow-y:auto;overscroll-behavior:contain;scrollbar-width:thin;scrollbar-color:#e9adbf66 transparent;min-width:136px;max-width:min(360px,calc(100vw - 20px));padding:5px;background:linear-gradient(141deg,rgba(62,64,83,.97),rgba(34,37,53,.95) 65%,rgba(53,49,67,.96));border:1px solid #f3e8f478;border-radius:12px;box-shadow:inset 0 1px 0 #fff3,0 13px 32px #170e2259,0 2px 8px #140b251a;backdrop-filter:blur(30px) saturate(150%);color:#fff3f5;animation:choice-in .12s ease-out;transform-origin:top}
+.glass-options[data-side=above]{transform-origin:bottom}
+.glass-options[popover]{margin:0;inset:auto}
+@keyframes choice-in{from{opacity:.35;transform:translateY(-2px) scale(.986)}to{opacity:1;transform:none}}
+.glass-options [role=option]{min-height:34px;display:flex;align-items:center;justify-content:space-between;gap:18px;padding:7px 9px;cursor:pointer;line-height:1.45;border-radius:7px;font-size:12px}
+.glass-options [role=option] .ic{font-size:14px;visibility:hidden}
+.glass-options [aria-selected=true]{color:#ffdfbc}
+.glass-options [aria-selected=true] .ic{visibility:visible}
+.glass-options .pointed{background:linear-gradient(100deg,#ffb3964c,#f1a5cc32)}
+.glass-options [aria-disabled=true]{opacity:.42;cursor:default}
+@media(prefers-reduced-motion:reduce){.glass-options{animation:none}}
+
+.mod-switch[aria-busy=true]{color:var(--peach)}
+.mod-switch[aria-busy=true] .toggle{opacity:1}
+.seg:focus-visible,.section-tabs button:focus-visible{outline-offset:1px}
+.local-pager .button:active:not(:disabled){transform:scale(.94)}
+

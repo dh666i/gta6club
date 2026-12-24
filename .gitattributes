@@ -1,0 +1,7 @@
+# Byte-exact packaged files are covered by signed inventories and hashes.
+* -text
+*.py diff=python
+*.cs diff=csharp
+*.cpp diff=cpp
+*.webp binary
+*.woff2 binary

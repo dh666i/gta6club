@@ -1,0 +1,112 @@
+/* Leave controls, focus and accessible names in the DOM, above the glass. */
+club-lens {
+  display:block; position:absolute; inset:0; border-radius:inherit;
+  z-index:-1; overflow:hidden; pointer-events:none; user-select:none;
+}
+club-lens::part(image) { filter:var(--sky-tint); }
+club-lens::after {
+  content:""; position:absolute; inset:0; border-radius:inherit;
+  background:linear-gradient(135deg,#faf2ff26,transparent 33%,#ff9fc710 80%,#ffe8cb29),
+    radial-gradient(ellipse at center,#161025bc,#21193180 60%,#1d15252a 94%);
+  box-shadow:inset 0 1px 0 #ffffff54,inset 1px 0 3px #ffe1f239,
+    inset 0 -1px 1px #fff8ee51,inset -2px -2px 5px #adceff2c;
+}
+@media not (forced-colors:active) {
+  /* The dashboard stays still while the cover has its own camera movement. */
+  body:not(.reduce-motion) .dashboard-hero::after { animation:none; }
+  body .ambient::before { inset:0; transform:none; background-position:50% 53%; }
+  body .dashboard-start :is(.play,.cover-entry),body .cover-start .play,
+  body .club-starting .launch-progress,body .nav-selection {
+    isolation:isolate; background:#27203acc; border:1px solid #fff4f68c;
+    box-shadow:0 5px 18px #11092250,0 1px 2px #09041b50;
+    color:#fff; text-shadow:0 1px 4px #090414d6;
+    backdrop-filter:none;
+  }
+  body .dashboard-start :is(.play,.cover-entry),body .cover-start .play,
+  body .club-starting .launch-progress { position:relative; }
+  body .dashboard-start :is(.play,.cover-entry),body .cover-start .play { border-radius:999px; }
+  body .dashboard-start .play,body .cover-start .play {
+    background:linear-gradient(120deg,#b46656,#873857 73%,#8d5573);
+    box-shadow:0 5px 20px #1e102860,0 0 18px #ff9d7b30;
+    border-color:#fff0d3c2; font-weight:690;
+  }
+  body .play club-lens::after {
+    background:linear-gradient(110deg,#ffbe7b48,#e0586040 42%,#ff81b93d 85%,#ffd2ba52),
+      radial-gradient(ellipse at center,#221028d9,#31102e95 61%,transparent 98%);
+  }
+  body .play .ic { color:#ffe1bb; filter:drop-shadow(0 1px 4px #44151d80); }
+  body .dashboard-start .cover-entry club-lens::part(image) { opacity:.73; }
+  body .cover-start .play {
+    min-height:clamp(54px,8vh,74px); padding:12px clamp(28px,3.7vw,58px);
+    gap:10px; font-size:clamp(17px,1.65vw,23px);
+  }
+  body .club-starting .launch-progress { padding:14px 21px 12px; border-radius:21px; }
+  body .launch-progress club-lens::part(image) { opacity:.62; }
+  body .launch-progress .launch-count { color:#f1eaf6; line-height:1.4; }
+  body .launch-progress .launch-count:empty { display:none; }
+  body .nav-selection {
+    background:linear-gradient(105deg,#b36852,#6e3b61); border-color:#ffdecb8f;
+    border-radius:14px; box-shadow:0 4px 13px #11092236;
+  }
+  body .nav-selection club-lens::part(image) { opacity:.45; }
+  body .nav-selection::before { left:3px; width:2px; }
+  body .sidebar .nav-item.active { text-shadow:0 1px 4px #24102e99; }
+  body .club-starting::before {
+    background:linear-gradient(103deg,#150d27af, #21163657 47%, #21152d08 89%),
+      linear-gradient(0deg,#0d0c25c7,transparent 76%,#1a132e30);
+  }
+  body:not(.photo-background) .club-starting::before {
+    background:linear-gradient(94deg,#160e30ce 0%,#241338ad 27%,#34163b31 49%,transparent 66%),
+      linear-gradient(0deg,#170d2ca6,transparent 38%,transparent 89%,#170d2c36);
+  }
+  body.immersive:not(.photo-background) .window-actions button { color:#fff; opacity:.94; filter:drop-shadow(0 1px 2px #24122f8c); }
+  body:not(.photo-background) .cover-start .play club-lens::part(image),
+  body:not(.photo-background) .launch-progress club-lens::part(image) { filter:none; }
+  body:not(.photo-background) .launch-back { text-shadow:0 1px 6px #180e2e; }
+  body .launch-content h2,body .launch-brand { text-shadow:0 2px 16px #130e2b6e; }
+  body .launch-keys span { text-shadow:0 1px 5px #120f24; }
+  body :is(.dashboard-start,.cover-start) :is(.play,.cover-entry):hover:enabled {
+    border-color:#fff5e6e6; box-shadow:0 6px 24px #19072160,0 0 17px #ffccb645;
+  }
+  body :is(.play,.cover-entry):focus-visible {
+    outline:2px solid #ffedd5; outline-offset:3px;
+  }
+}
+@media(prefers-reduced-motion:no-preference){
+  body:not(.reduce-motion,.photo-background,.club-running) .art-ready .launch-sky::after {
+    content:""; position:absolute; pointer-events:none;
+    inset:22% 48% 8% -14%;
+    background:radial-gradient(ellipse at 58% 51%,#fff2ba90, #ffae813a 33%, transparent 69%);
+    animation:coast-light 6s ease-in-out infinite alternate;
+  }
+  body:not(.reduce-motion,.club-running) .club-starting .cover-start .play { overflow:hidden; }
+  body:not(.reduce-motion,.club-running) .club-starting .cover-start .play::before {
+    content:""; position:absolute; inset:0; pointer-events:none;
+    background:linear-gradient(115deg,transparent 30%,#fff6df48 49%,transparent 69%);
+    animation:coast-glint 6s .45s ease-in-out infinite both;
+  }
+  .poster-held .launch-sky::after,.poster-held .cover-start .play::before,
+  body.background-window .club-starting .launch-sky::after,
+  body.background-window .club-starting .cover-start .play::before { animation-play-state:paused!important; }
+  body:not(.reduce-motion,.club-running) button club-lens::part(image) {
+    transition:transform var(--time-dialog) var(--glide);
+  }
+  body:not(.reduce-motion,.club-running) button:enabled:hover club-lens::part(image) {
+    transform:scale(1.025);
+    transform-origin:var(--light-x,50%) var(--light-y,50%);
+  }
+  body:not(.reduce-motion,.club-running) button:enabled:active club-lens::part(image) {
+    transform:scale(1.09); transition-duration:var(--time-press);
+  }
+}
+@keyframes coast-light {
+  from { opacity:.2; transform:translate3d(-3%,3%,0) }
+  to { opacity:.94; transform:translate3d(15%,-5%,0) }
+}
+@keyframes coast-glint {
+  0% { transform:translateX(-85%); }
+  32%,100% { transform:translateX(85%); }
+}
+@media (forced-colors:active),(prefers-reduced-transparency:reduce){
+  club-lens { display:none; }
+}

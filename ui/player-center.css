@@ -1,0 +1,49 @@
+#tools-shortcut{color:#f7d9ca;white-space:nowrap}
+#modal.pc-dialog{width:min(680px,92vw);max-width:92vw;max-height:91vh;overflow:hidden;background:linear-gradient(140deg,#2d2845f8,#181b36fc);border:1px solid #efdaff38;box-shadow:0 22px 96px #100e2a88,inset 0 1px #fff2}
+.pc-dialog #modal-body{padding:0;overflow:hidden;max-height:none}
+.pc{display:flex;flex-direction:column;max-height:88vh;padding:21px 23px;gap:12px;line-height:1.5}
+.pc header,.pc footer,.pc-row{display:flex;align-items:center;gap:10px;justify-content:space-between}
+.pc header h2{margin:0 auto 0 0;font-size:18px;font-weight:650}
+.pc h3{font-size:14px;margin:14px 0 6px;color:#ffd0b7}
+.pc footer{justify-content:flex-end;flex-wrap:wrap}
+.pc footer:empty,#pc-msg:empty{display:none}
+.pc-scroll{min-height:0;overflow:auto;scrollbar-gutter:stable;padding:2px 4px;overscroll-behavior:contain}
+.pc-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:9px;padding-block:2px}
+.pc .pc-tile{display:flex;align-items:flex-start;gap:9px;text-align:left;min-height:82px;padding:15px 10px;border:1px solid #f8efff13;background:linear-gradient(124deg,#fff1,#f1e8ff05);border-radius:15px;font-size:14px;font-weight:620;color:#fff;transition:background-color .14s,translate .14s}
+.pc-tile small{display:block;font-size:11px;font-weight:450;color:#ccc7db;line-height:1.45;margin-top:5px}
+.pc-tile .ic{font-size:18px;color:#ffb798;flex:none;margin-top:2px}
+.pc-tile:nth-child(3n) .ic{color:#91e1df}
+.pc-tile:nth-child(3n+2) .ic{color:#d5baff}
+.pc .pc-tile:hover{background-color:#ffcab421;border-color:#ffd3ba44;translate:0 -1px}
+.pc button:focus-visible,.pc input:focus-visible,.pc select:focus-visible{outline:2px solid #95eee4;outline-offset:-2px}
+.pc .pc-row{padding:9px 2px;border-bottom:1px solid #fff1;color:#d9d3e7;font-size:13px;overflow-wrap:anywhere}
+.pc-row strong{color:#a9efe4;text-align:right;font-weight:550}
+.pc .help{white-space:normal;line-height:1.62;margin:5px 0 10px}
+.pc .help:empty{display:none}
+.pc .button,.pc .primary{flex-shrink:0;white-space:normal;overflow-wrap:anywhere}
+.pc .pc-check{display:flex;align-items:center;gap:10px;font-size:13px;padding:8px 6px;border-radius:9px;cursor:pointer}
+.pc-check:hover{background:#fff1}
+.pc .pc-check input{accent-color:#ffbc9d;width:16px;height:16px}
+.pc-cols,.pc-layout{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:4px 16px}
+.pc-layout .pc-row{cursor:grab}
+.pc-layout .pc-row:nth-child(-n+6){color:#ffc9b0}
+.pc-key.new{color:#a4edca}.pc-key.changed{color:#ffcf9c}.pc-key.bad{color:#ff929e}
+.pc input:not([type=checkbox]),.pc select{font:inherit;min-width:0;max-width:100%;color:#fff;border:1px solid #ffffff26;border-radius:10px;padding:8px 10px;background:#26263f}
+.pc input:not([type=checkbox]){flex:1}
+.pc-select option,.pc option{background:#27243b}
+.pc-warn,#pc-msg{color:#ffc499;font-size:13px;white-space:normal;overflow-wrap:anywhere}
+.pc-working .pc footer:after{content:"正在处理…";color:#b6e9e4;font-size:12px}
+.pc-working .pc [data-cmd]{opacity:.6;pointer-events:none}
+@media(max-height:600px){.pc{padding:14px 18px;gap:8px}.pc .pc-tile{min-height:70px;padding:11px 10px}}
+@media(min-width:1520px) and (min-aspect-ratio:2/1){#modRows .local-list,#saveRows .local-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:22px;align-content:start}.pc-dialog#modal{width:820px}.pc-grid{grid-template-columns:repeat(4,minmax(0,1fr))}}
+
+
+#pc-keyboard{margin:12px auto;padding:9px;border-radius:14px;background:#130f204a;border:1px solid #ffffff19}
+#pc-keyboard>div{display:flex;gap:4px;flex-wrap:wrap;margin:4px}
+#pc-keyboard kbd{font:600 11px/26px "Segoe UI","Microsoft YaHei";flex:1;min-width:16px;text-align:center;background:#ffffff0c;color:#b3b8cd;border:1px solid #ffffff1a;border-radius:6px;padding:0 4px}
+#pc-keyboard kbd:nth-child(1),#pc-keyboard kbd:nth-last-child(1){flex:1 1 auto}
+#pc-keyboard .changed{color:#ffcf9c;border-color:#ffb0536e;background:#ffac5015}
+#pc-keyboard .new{color:#a5efce;border-color:#74ddab70;background:#46ff9e17}
+#pc-keyboard .bad{color:#ff929e;border-color:#ff859692;background:#ff719620}
+#tools-shortcut.pc-attention{box-shadow:inset 0 0 0 1px #ffc89677;color:#ffce9f}
+

@@ -1,0 +1,471 @@
+Welcome to ViceNet|欢迎使用 ViceNet
+Welcome|欢迎
+Language models|对话模型
+Voices|语音
+Keybinds|快捷键
+connecting…|正在连接…
+AI on|AI 已开启
+AI off|AI 已关闭
+Monitor|运行状态
+Dashboard|控制台
+Live Feed|实时动态
+AI Requests|AI 请求
+Conversations|对话记录
+Event Bus|事件列表
+Short-lived Events|临时事件
+World|游戏世界
+NPCs|游戏角色
+Phone & Texts|手机与短信
+NPC Packages|角色包
+Memory|记忆
+World Knowledge|世界知识
+Omnisight|全景感知
+Framework|扩展管理
+Actions|动作
+Plugin Hub|插件中心
+Triggers|触发条件
+Prompts|提示词
+Game Assets|游戏资源
+Emote Searches|表情搜索
+Game Scripts|游戏脚本
+ViceNet API|ViceNet 接口
+AI & Voice|AI 与语音
+LLM Roles & Providers|模型与服务商
+API Keys|服务密钥
+Universal Translator|通用翻译
+Voices & Cloning|声音与音色
+Whisper (speech-to-text)|Whisper 语音识别
+System|系统
+Settings|设置
+Log|日志
+Setup Wizard|设置向导
+🌐 Language|🌐 界面语言
+Language|语言
+Set up ViceNet|开始设置
+Skip|跳过
+Four quick steps: the AI that writes what people say, the voices they speak with, and your keys. You can change everything later in the menu; this wizard is always under|只需四步，设置对话、语音和快捷键。之后也可以随时打开
+What NPCs speak, text and think in, and the language of this dashboard and of ViceNet's text in the game. You can change it again any time at the top of the|同时设置角色对话、短信、控制台和游戏菜单的语言。之后可在
+page (the first item in the menu), or here in the Setup Wizard.|顶部或设置向导里更改。
+What NPCs speak and text in, and the language of this dashboard and ViceNet's text in the game. Also in step 1 of the Setup Wizard.|更改角色对话、短信、控制台与游戏菜单的语言。
+Which AI writes the dialogue?|选择对话服务
+ViceNet sends every line, memory and decision to a language model. One provider can run all of it.|对话、记忆和决策会交给你选择的模型。使用在线服务可能产生费用。
+recommended|推荐
+Back|返回
+Next|下一步
+Save & continue|保存并继续
+Finish|完成
+Save|保存
+Cancel|取消
+Reset|重置
+Remove|移除
+Delete|删除
+Install|安装
+Disabled|已关闭
+Enabled|已开启
+Search|搜索
+Clear|清空
+Refresh|刷新
+Test|测试
+Download|下载
+Send|发送
+Open|打开
+Close|关闭
+Error|出错了
+Status|状态
+Name|名称
+Provider|服务商
+Model|模型
+Models|模型列表
+Text-to-speech|语音合成
+Speech-to-text|语音识别
+Voice|音色
+Server address|服务地址
+Model for every role|所有角色使用的模型
+ViceNet uses this one model for everything (you can fine-tune each role on LLM Roles & Providers).|默认共用这个模型。也可以在「模型与服务商」里单独修改。
+OpenRouter uses ViceNet's tuned defaults for each role.|OpenRouter 会按角色使用预设模型。
+saved (paste to replace)|已保存，可粘贴新密钥
+paste your key|粘贴密钥
+How NPCs speak (text-to-speech)|角色如何说话
+How you speak to them (speech-to-text, push-to-talk)|如何识别你说的话
+Install Piper|安装 Piper
+Local Whisper|本地 Whisper
+Local Whisper (bundled)|本地 Whisper
+Downloads whisper.cpp and a speech model once (about 150 MB).|首次下载识别程序和模型，约 # MB。
+Install local Whisper|安装本地语音识别
+Free, offline; one-click install.|免费离线使用，一键安装。
+Accurate, needs an OpenAI key.|识别准确，需要 OpenAI 密钥。
+Very fast, needs a Groq key.|速度快，需要 Groq 密钥。
+Other local Whisper server|其他本地 Whisper 服务
+Any OpenAI-compatible server.|支持兼容 OpenAI 的服务。
+Windows voices (local)|Windows 本地语音
+Free, offline, built into Windows.|Windows 自带，免费离线使用。
+Subtitles only.|只显示字幕。
+Free, runs on your PC.|在本机运行，免费使用。
+Free, runs on your PC; needs a strong GPU.|在本机运行，显卡要求较高。
+Cheap, strong chat models.|对话能力强，价格较低。
+Very fast hosted models.|响应快速的在线模型。
+Pay-as-you-go access to many models with one key.|一个密钥可用多种模型，按用量付费。
+GPT models, plus OpenAI speech.|支持 GPT 模型和 OpenAI 语音。
+Any server that speaks the OpenAI API.|支持兼容 OpenAI 接口的服务。
+Custom (OpenAI-compatible)|自定义服务（兼容 OpenAI）
+One key, hundreds of models. ViceNet's defaults (SkyrimNet's Balanced preset) are tuned for it.|一个密钥可使用多种模型，已预设适合的参数。
+NVIDIA's hosted models; free trial key from build.nvidia.com.|NVIDIA 在线模型，可在 build.nvidia.com 申请试用。
+Free, offline neural voices.|免费的离线语音。
+Very natural cloned voices.|自然的合成声音。
+OpenAI's voices, or Kokoro running on your PC.|使用 OpenAI 语音或本机的 Kokoro。
+Designs a voice for every person from how they talk, and clones game voices. Ships with ViceNet's voice library.|根据角色的说话方式生成声音，包含 ViceNet 音色库。
+Click a button, then press the key or combination (Ctrl, Shift, Alt + a key) you want. Esc cancels. larp uses F6, F7, F9 and F10 itself.|Club 会自动安排菜单键，实际按键可在启动器的扩展页查看。
+Text box & menu|对话框与菜单
+Opens the text box at the bottom of the screen; the arrow keys open the menu.|打开屏幕下方的对话框，用方向键选择菜单。
+Push-to-talk (hold)|按住说话
+Hold to talk into your microphone, release to send.|按住说话，松开发送。
+Phone: Messages|手机短信
+Opens the ViceNet phone: contacts, texts and group chats.|查看联系人、短信和群聊。
+ViceNet menu|ViceNet 菜单
+Opens ViceNet's settings page in the game. Press again to close.|打开游戏内设置，再按一次关闭。
+Extra text-box key|备用对话键
+An optional second key for the text box.|可选的第二个对话键。
+Continue the scene|继续对话
+The next person in the scene says their line.|让下一位角色接话。
+You|你
+On|开
+Off|关
+Key: text box & menu|对话与菜单键
+Key: phone|手机键
+Key: ViceNet menu|设置键
+Key: continue the scene|继续对话键
+Key: push-to-talk (hold)|按住说话
+Key: extra text-box key|备用对话键
+Mute vanilla lines of|关闭原声对白
+persistent NPCs|常驻角色
+NPCs you talked to|聊过天的角色
+Mute NPC pain sounds|关闭角色受伤音效
+Game Master conversations|角色主动对话
+Game Master every|主动对话间隔
+Narrate big events|重大事件旁白
+Speak narration aloud|朗读旁白
+Witnesses react to events|旁观者回应
+NPC actions|角色动作
+Embedded actions (1 AI call)|对话与动作合并
+Subtitles|字幕
+NPC voices|角色语音
+Voice volume|语音音量
+Nearby (AI lines)|附近角色对话
+Hearing radius|听觉范围
+Temperature|对话随机性
+Windows voices|系统语音
+Off (subtitles only)|关闭（仅字幕）
+Start an NPC conversation now (Game Master)|发起角色对话
+Continue the scene (the next person speaks)|让下一位角色接话
+Auto|自动
+My Group|我的小队
+whoever you address (ViceNet decides)|自动判断交谈对象
+your group (all your companions)|小队全员
+Backspace: back to typing|退格键返回输入
+Talk to someone specific|选择交谈对象
+Talk to someone specific  >|选择交谈对象  >
+Phone: Messages  >|手机短信  >
+Enter: talk to them  -  Backspace: back|回车交谈    退格返回
+in a vehicle|在车里
+INSTRUCTIONS|操作说明
+FIRST TIME|首次使用
+Messages|短信
+Archived|已归档
+friend|朋友
+stranger|陌生人
+enemy|仇人
+confidant|知己
+acquaintance|熟人
+met once|有过一面之缘
+close friend|好友
+No contacts yet.|还没有联系人。
+Ask someone you get on|和角色熟悉后，
+with for their number.|可以询问对方的电话号码。
+They show up here.|联系人会显示在这里。
+Enter: open  -  Del: remove  -  Backspace: close|回车查看    Del 移除    退格关闭
+Text message|发送短信
+Enter: send  -  Up/Down: scroll  -  Backspace: back|回车发送    上下翻页    退格返回
+Windows: roll down|降下车窗
+Windows: roll up|升起车窗
+Lights: on|打开车灯
+Lights: off|关闭车灯
+Radio: (no stations found)|未找到电台
+Car controls|车辆控制
+Up/Down: choose  -  Enter: apply  -  Esc: close|上下选择    回车确认    Esc 关闭
+Remove Companion|移出小队
+Set Companion|邀请入队
+Follow On Foot|步行跟随
+Follow In Car|驾车跟随
+Come Along|一起走
+Wait In Car|在车里等
+Remove Contact|删除联系人
+Get Contact|索要号码
+Dismiss All|解散小队
+No companions to dismiss|没有队友
+Fix Follow|恢复跟随
+No companions to fix|没有掉队的同伴
+Teleport All|召集全员
+No companions to bring|没有可召集的队友
+Walk|步行
+Run|跑步
+Sprint|冲刺
+Your pace|保持同步
+Line|横排
+Column|纵队
+Wedge|楔形
+Circle|环形
+Loose|分散
+TALK|交谈
+AI calls and voices pause while the game is paused.|暂停游戏后，对话和语音也会暂停。
+AI On|启用 AI
+Off: ViceNet makes no AI calls at all (talk, texts, Game Master, voices). Your people stay; nothing is lost.|关闭后暂停对话、短信和语音，已有角色资料会保留。
+Show what NPCs say.|显示角色说的内容。
+Where Lines Show|字幕位置
+Overhead: above the head when close and on screen, at the bottom otherwise.|选「头顶」时，附近角色的字幕显示在头顶，其他字幕显示在屏幕底部。
+Off-Screen Lines At Bottom|画面外的字幕
+On: when the person speaking is off screen, their line shows at the bottom. Off: it isn't shown.|开启后，看不见的角色说话时，字幕会显示在屏幕底部。
+Nearby Radius (m)|交谈范围（米）
+Only NPCs this close talk and hear you.|只有范围内的角色能听到你并参与对话。
+Inner Thoughts|心里话
+Every line comes with what they really think.|对话时同时显示角色心里的想法。
+Game Master|角色主动对话
+NPC-to-NPC scenes and follower check-ins.|让路人彼此交谈，同伴也会主动问候你。
+Spoken Narration|朗读旁白
+The narrator reads narration aloud.|用语音播放旁白。
+Voice Volume|语音音量
+AI voices' loudness.|调整角色的说话音量。
+Formation|队形
+How everyone following you walks with you.|选择同伴跟随你的方式。
+Spacing (m)|间距（米）
+Metres between companions.|调整同伴之间的距离。
+Pace|步速
+Your pace, or always walk / run / sprint.|跟随你的步速，或始终步行、跑步、冲刺。
+Manage companions|管理同伴
+Manage in the corner menu when you stand right next to a companion: fix follow, fix combat, wait, follow in car or on foot, give gun, remove.|靠近同伴时可以让对方等候、上车或跟随，也可以恢复跟随和移出小队。
+Companion Map Icon|同伴地图图标
+The icon companions get on the map.|选择同伴在地图上的标记。
+Meetup Map Icons|见面地点标记
+An icon on every planned meetup, gone an hour after.|把约好的地点标在地图上，一小时后自动移除。
+Visitors From Traffic|访客驾车到场
+A visitor's car takes the place of a traffic car out of sight.|让访客使用视野外的路人车辆到场。
+Sneaking Hides You|潜行隐藏行踪
+While crouched, NPCs only know you're there once they see you.|蹲下时，只有看到你的角色才会注意到你。
+TALK Prompt|交谈提示
+The game's TALK prompt on the person you face.|面对角色时显示交谈提示。
+TALK (F) Does|交谈方式
+Open the text box with them picked, or pick them for voice chat.|选择打开对话框，或直接和该角色语音聊天。
+Phone In The Game Phone|用游戏手机收短信
+F2 shows the ViceNet phone inside the game's phone.|按短信快捷键，在游戏手机里查看 ViceNet 消息。
+Face Lip Sync|口型同步
+Experimental: the jaw moves with the AI voice.|测试功能。角色说话时嘴部会跟随语音活动。
+Talk|交谈
+Companions|同伴
+Overhead|头顶
+Bottom|底部
+NPCs Only|仅角色
+Your Pace|跟随我的步速
+Objective|目标
+Location|位置
+Small Dot|小圆点
+Open Text Box|打开对话框
+Voice Chat|语音聊天
+ViceNet AI on|已开启 ViceNet 对话
+ViceNet AI off: no AI calls until you switch it back on|已暂停 ViceNet 对话
+None|未设置
+everyone|所有角色
+nobody|不静音
+none|无
+No contacts yet. Ask someone you get on with for their number. They show up here.|还没有联系人。和角色熟悉后，试着向对方要个电话号码。
+Up/Down choose · Enter open · Del remove · Backspace close|上下选择    回车打开    Del 移除    退格关闭
+New group|新建群聊
+Group settings|群聊设置
+(type a name)|输入群名
+Create group|创建群聊
+Enter: add/remove - type the name - Backspace: back|回车增减成员    输入群名    退格返回
+Add contact|添加联系人
+Phone number|手机号码
+Save failed|保存失败
+Numbers only - Enter: save - Backspace: back|输入数字    回车保存    退格返回
+Enter send · @ mention · Tab members · /l location · Backspace back|回车发送    @ 提及    Tab 成员    /l 定位    退格返回
+Enter send · Up/Down scroll · /l your location · Backspace back|回车发送    上下翻页    /l 定位    退格返回
+(# newer below)|下方还有 # 条新消息
+typing...|正在输入…
+Left/Right: pick who hears it (teal)  -  Down: options for them  -  any key: back to typing|左右选人    下键查看操作    其他键继续输入
+Left/Right: choose  -  Enter: do it  -  Up: hide the options|左右选择    回车确认    上键收起
+Up/Down: choose  -  Left/Right/Enter: change  -  Backspace or Tab: back to the text box  -  Esc: close|上下选择    左右调整    退格或 Tab 返回输入    Esc 关闭
+Nobody nearby. Walk up to people, then try again.|附近没人，靠近其他人后再试。
+OpenAI-compatible|兼容 OpenAI
+ElevenLabs (voice cloning)|ElevenLabs 音色
+Inworld (voice cloning)|Inworld 音色
+Piper (free, local)|Piper（本地免费）
+Pocket-TTS (free, local, CPU)|Pocket-TTS（本地免费，使用 CPU）
+The settings page in the game needs VISE's UI kit (VISE 0.4 or later). Everything is on the dashboard too.|请先启用 VISE，也可以在 Club 里打开「对话设置」。
+game connected|已连接游戏
+game not connected|未连接游戏
+ViceNet not running|请先启动 ViceNet
+AI off: no AI calls until you switch it back on|已暂停 AI 服务，重新开启后恢复。
+ViceNet's AI on/off. Off: no AI calls at all (talk, texts, Game Master, voices, speech recognition); nothing is lost. Also on the game's ViceNet settings page (Talk).|关闭后暂停对话、短信、语音和识别，保留已有数据。也可以在游戏里打开「交谈」设置。
+Inworld API key (Base64, from platform.inworld.ai)|Inworld 服务密钥（Base#，可在 platform.inworld.ai 获取）
+ElevenLabs API key|ElevenLabs 服务密钥
+Gemini API key (from aistudio.google.com/apikey)|Gemini 服务密钥（可在 aistudio.google.com/apikey 获取）
+OpenAI key (leave empty for Kokoro)|OpenAI 服务密钥（使用 Kokoro 时留空）
+OpenAI key|OpenAI 服务密钥
+Groq key|Groq 服务密钥
+Pocket-TTS (local, CPU)|Pocket-TTS（本地 CPU）
+Google's Gemini voices: 30 voices, each line spoken in its tone. Key from aistudio.google.com.|Google 提供 # 种 Gemini 音色，可在 aistudio.google.com 获取密钥。
+Free, runs on your CPU (no GPU needed). ViceNet downloads and sets it up by itself (about 1 GB). Can clone people's voices with free Hugging Face access.|本机 CPU 免费运行，自动下载约 # GB。部分音色需申请 Hugging Face 访问权限。
+Clones every person from their own recording on your NVIDIA GPU. Free, no voice limit; install it after the wizard (LLM Roles & Providers > Text-to-speech).|使用 NVIDIA 显卡在本机合成语音。完成向导后到「模型与服务商」安装。
+saving…|保存中…
+Saved|已保存
+Type the model name.|请输入模型名称。
+Setup skipped: it's under Setup Wizard any time|已跳过，之后可以在「设置向导」中继续。
+ViceNet is set up|ViceNet 设置完成
+No key|清除快捷键
+No Omnisight screenshot yet|还没有游戏画面
+(vision role, every few seconds; borderless/windowed mode)|需启用视觉模型并使用无边框或窗口模式
+No scene description yet.|还没有场景描述。
+System status|运行状态
+Game|游戏
+playing|游戏中
+not connected|未连接
+AI calls and voices are on hold|对话和语音已暂停
+Dialogue LLM|对话模型
+Prompt cache|提示词缓存
+on|已开启
+off|已关闭
+# of # input tokens cached (#%)|已缓存 # / # 个输入词元（#%）
+# memories · # events in open segments · # generated|# 条记忆 · # 个进行中事件 · 已生成 # 条
+Game UI (native)|游戏内界面
+help text|帮助文字
+big messages|大字通知
+subtitles|字幕
+map icon names|地图图标名称
+face rig lip sync|口型同步
+VIper mods|VIper 扩展
+none found (no VIper mods in this game, or not in game yet)|未检测到，可能尚未进入游戏
+Story|剧情
+not read yet (in game, after a few seconds)|进入游戏后自动读取
+# actions · # triggers · # decorators · # event types · # prompts|# 个动作 · # 个触发条件 · # 项修饰 · # 种事件 · # 条提示词
+Mods (API)|已连接扩展
+none connected|尚未连接
+Time · weather|时间与天气
+Nearby NPCs|附近角色
+m|米
+Doing|当前动作
+Packages|角色包
+nobody near|附近没人
+Short-lived events|临时事件
+When|时间
+Event|事件
+Type|类型
+nothing active|暂无进行中的事件
+Recent errors|最近错误
+No errors|没有错误
+Recent API requests|最近请求
+Time|时间
+Role|用途
+For|对话对象
+ms|毫秒
+Tokens in / out / cached|输入 / 输出 / 缓存
+Reply|回复
+Context every NPC gets|角色可见的信息
+Waiting for the game…|等待游戏启动…
+Start a Game Master conversation|让角色开始对话
+Omnisight now|立即识别场景
+Game Master asked for a conversation|已请求角色对话
+Capturing…|正在获取画面…
+Save settings|保存设置
+AI Calls|AI 请求
+Actions it adds|新增动作
+Action|动作
+What it does|作用
+Params|参数
+Result|结果
+Cost|费用
+Try it|试用
+Translate|翻译
+translating…|翻译中…
+Loading…|加载中…
+Key: talk to the person you face|与面前的人交谈
+Several actions per line|每句可做多个动作
+Most actions per line|每句最多动作数
+Talk Key|对话键
+The key that talks to the person you face. F uses the game's TALK prompt; any other key talks to them straight away (no game prompt shown).|按 F 使用游戏自带对话提示，其他键会直接和面前的角色交谈。
+TALK Does|对话方式
+The ViceNet app opens inside the game's phone.|从游戏手机打开 ViceNET。
+Mouths move with the AI voice (the game's FaceEngine: jaw, lip shapes, mood face).|角色的嘴型和表情跟随语音变化。
+base: multilingual|标准版（支持中文）
+Whisper local|本地语音识别
+Local speech recognition|本地语音识别
+Download model|下载模型
+Install Whisper|安装语音识别
+Talk to the person you face|和面前的角色交谈
+Save changes|保存设置
+Connected|已连接
+Disconnected|未连接
+Game phone|游戏手机
+Enable voice|开启语音
+Select a model|选择模型
+Companion menu|同伴菜单
+Companion beside the game's Greet and Taunt when you focus on a companion: give an item, give or take a weapon, hold hands, two-person animations.|看向同伴时，在问候和挑衅旁显示互动菜单，可以赠送物品、交换武器、牵手或进行双人互动。
+Workplace Map Icons|工作地点地图图标
+A blue icon on every place you have people working at.|在雇员工作的地点显示蓝色图标。
+Active|进行中
+Offers|可接任务
+History|历史记录
+Mission maker|任务编辑器
+Mission Maker|任务编辑器
+Offer a test mission|发送测试任务
+Missions|任务
+Mission|任务
+IntelEngine is writing a job...|正在生成任务…
+Game Master on|启用故事主持人
+Accept|接受
+Deny|拒绝
+Deny (Silent)|静默拒绝
+Meet them|与对方见面
+Hand over|交给对方
+Hold hands|牵手
+Let go|松手
+Give item|赠送物品
+Give weapon|交给武器
+Take weapon|取回武器
+Companion|同伴
+Businesses|经营
+Business|生意
+Employees|雇员
+Employment|雇佣
+Workplace|工作地点
+Jobs|工作
+IntelEngine|情报系统
+Quest giver|委托人
+Place|地点
+Reward|报酬
+Objectives|任务目标
+New mission|新任务
+Start mission|开始任务
+Create mission|创建任务
+Active missions|进行中的任务
+Mission history|任务历史
+Kind of story|故事类型
+Generate|生成
+Offer|发出邀请
+Cancel mission|取消任务
+Select a companion|选择同伴
+Offer to player|向玩家发出邀请
+Start a story|开始故事
+Choose a template|选择模板
+A business, landmark, street or district ViceNet knows. Not used for "Meet them".|填写商店、地标、街道或地区名称。见面任务无需填写。
+Payment|报酬
+Dismiss|遣散
+Hire|雇用
+Relationships|人际关系
+Completed|已完成
+Failed|未完成
+Pending|等待处理
+In progress|进行中
+Description|描述
+Details|详情
+Destination|目的地
+Title|标题
+No active missions.|当前没有进行中的任务。

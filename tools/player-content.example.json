@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "revision": 1,
+  "lessons": {
+    "work": "驾驶时先确认已进入车辆操作场景。请按下方当前绑定操作。",
+    "fishing": "查看当前钓鱼操作。键位按本机方案展示。"
+  },
+  "issues": {},
+  "notes": {},
+  "bindings": [],
+  "advice": {},
+  "compatibility": {},
+  "graphics": [],
+  "challenges": [
+    3,
+    4,
+    5
+  ]
+}

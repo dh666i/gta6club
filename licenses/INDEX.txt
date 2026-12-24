@@ -1,0 +1,56 @@
+GTA 6 Club · 组件与授权
+
+界面
+Liquid Glass © 2026 Amir Mushich
+https://amirmushich.com/lab/liquid-glass/
+https://amirmushich.com/lab/liquid-glass/tool/liquid-glass.js
+Club 采用可导出组件中的 WebGL 2 渲染器，适配小尺寸控件的折射边缘、背景取景和画布复用。
+
+运行与图形
+Direct3D-1.620.2.txt 为 Microsoft Direct3D Agility SDK 1.620.2 的许可，适用于单独提供的 D3D12Core.dll。FidelityFX-2.4.0.txt 和 FidelityFX-third-party.md 为 AMD FidelityFX SDK 2.4.0 的许可及第三方声明。Microsoft-VC-Runtime.txt 为从微软安装的 Visual C++ 2015–2022 x64 运行库的最终用户许可。桌面窗口使用 Microsoft Edge WebView2 SDK，其再发行声明在 Microsoft-WebView2.txt。WebView2 Evergreen 由微软及 Windows 安装和更新。
+
+可选 NVIDIA 图形组件
+NVIDIA® DLSS 310.9.16 与 NVIDIA® Reflex 提供可选的图形增强，使用 NVIDIA Streamline v2.14.16 x64 运行库。NVIDIA、DLSS 和 NVIDIA Reflex 是 NVIDIA Corporation 的商标。可通过启动器取得经校验的文件，或导入 NVIDIA 官方 ZIP 和本机组件。NVIDIA-DLSS.txt、NVIDIA-Reflex.txt、NVIDIA-NIS.txt 和 Streamline.txt 列出相应的原版许可。
+https://github.com/NVIDIA/DLSS/tree/v310.9.16
+https://github.com/NVIDIAGameWorks/Streamline/releases/tag/v2.14.16
+Streamline-third-party.md 附有 NVIDIA Streamline v2.14.16 的第三方声明。
+
+游戏运行和模组
+LARP v1.3.1-rc.1（Windows NVIDIA 候选版），GPL-3.0-or-later，上游 commit 5d4fcd99623f60addfe8b24b90f6630b6784c4a1。Club 构建支持按场景设置键鼠、显示对应按键、额外帧率选项及呈现计数。GHST v0.5.3，GPL-3.0-or-later，commit 839b9f44bea8020d8dcebf30dc365c9a533c1cdc。其简体中文菜单由中文社区 v0.4.6-cn.1 的呈现层移植，并补译 v0.5.3 操作和帮助。LARP 的修改日期为 2026-12-09，GHST 汉化的修改日期为 2026-12-08。
+https://github.com/larpcity/larp
+https://github.com/ghstace/ghst-trainer
+https://github.com/chromium4850/ghst-trainer-chinese
+
+ViceTrack 中文成就记录基于 Cristian Schmidt 的 MIT 许可代码。成就目录、菜单与通知的中文改动见 runtime/Larp/licenses/ViceTrack/ViceTrack-zh-CN.patch。署名和许可见同目录的 CREDITS.md 与 LICENSE。
+
+sources/LARP-GHST-source.zip 包含对应的完整组件源码、着色器源码、构建命令、锁定的第三方依赖源码和原许可。根目录的 LARP-GPL-3.0.txt、GHST-GPL-3.0.txt、GHST-NOTICE.md、GHST-localization-NOTICE.md、GHST-THIRD_PARTY.md 与 Rust-crates.txt 可分别查阅上述授权及署名。独立模组由相应作者提供，其许可和素材归属见 runtime/Larp/licenses。
+
+桌面界面与本地服务
+Geist 字体采用 SIL Open Font License，Phosphor 图标采用 MIT 许可。海岸照片来源和许可见 Miami-Sunset-CC0.txt。发行图标为 GTA 6 Club 单独设计。本地服务使用 CPython、PyInstaller 启动器、OpenSSL、libffi 等组件，请参阅 Python-LICENSE.txt 和 PyInstaller-COPYING.txt。Python 附带的第三方组件声明与许可一起提供。
+This product includes software developed by the OpenSSL Project for use in the OpenSSL Toolkit (http://www.openssl.org/).
+This product includes cryptographic software written by Eric Young (eay@cryptsoft.com).
+This product includes software written by Tim Hudson (tjh@cryptsoft.com).
+
+各许可证由其权利人分别提供，仅适用于对应组件。Grand Theft Auto 和相关游戏商标、用户本机的游戏文件和原画归各自权利人所有。GTA 6 Club 是独立的第三方工具。
+
+封面模式使用 Rockstar Games 的 Grand Theft Auto VI 官方横版壁纸（3840 × 2160），原画版权归其权利人所有。
+Jason and Lucia Beach、Jason Lucia Rooftop、Jason and Lucia 01、Jason and Lucia Robbery、Jason and Lucia 02、Dre'Quan Priest、Cal Hampton、Raul Bautista。
+https://www.rockstargames.com/VI/media/artwork-wallpapers
+
+组件更新的签名验证使用 PyNaCl、libsodium 和 CFFI，许可见 PyNaCl.txt、libsodium.txt 和 CFFI.txt。
+
+VODKA 工程车键鼠适配器使用 Ethan Aldrich 的 ViceHook v0.3.2。运行库的署名及许可见 ViceHook-MIT.txt 和 ViceHook-NOTICE.md，相关 MinHook 许可见 MinHook-BSD.txt。
+车型标识和脚本函数编号取自 modpapi/scripthook-vi 的 GTA VI NativeDB（Xbox 1.0.2.1）。Club 从数据库选取工程车型号和脚本查询，用于识别驾驶场景和显示单机地图位置。数据库按 CC BY 4.0 授权，全文见 ViceHook-NativeDB-CC-BY-4.0.txt。
+https://github.com/0x000NULL/vicehook/releases/tag/v0.3.2
+https://github.com/modpapi/scripthook-vi/tree/main/nativedb
+
+局域网联机
+Club 内置 bcortezf 和 VI:MP 项目贡献者发布的 VI:MP v0.2.8。原版发行包位于 runtime/VI-MP/windows-x64.zip，内含 GPL-3.0-or-later 许可、第三方声明和作者署名。对应版本源码可从下列地址取得。
+https://github.com/bcortezf/VI-MP/tree/v0.2.8
+
+互动地图使用时按需获取中文数据和地图图块，来自 clown262/gta6-map-cn（https://gta6map.top/），底图与部分坐标来自 GTADB.org，CC BY 4.0。Club 重新整理了分类、搜索与显示。
+可选的收集同步按类别和坐标匹配 GTAVIMap Native 的本地进度和 Open GTA 6 Map 数据（fbritoferreira，CC BY 4.0）。
+https://github.com/sizzlins/gtavimap-native
+https://github.com/fbritoferreira/gta6
+https://creativecommons.org/licenses/by/4.0/
+手机二维码由 Project Nayuki 的 QR Code generator 1.8.0 本地生成，许可见 QR-Code-generator-MIT.txt。

@@ -1,0 +1,10 @@
+{
+  "revision": "9e8a0e08983fbc0143875b53d4d9828d9e72ebc248f7f2d4bdd6c60535faa73d",
+  "files": {
+    "Direct3D-1.620.2.txt": "628fa83a99ab86c3bf6aa0a18c48ffbdff55e2d4a199e2aec20f808e81cc25c5",
+    "FidelityFX-2.4.0.txt": "410f9c138e766e846acf2dc93db768198def0293a017d7e3296815b451688dbe",
+    "Microsoft-VC-Runtime.txt": "76c6045b291b9fbd6049453142f8ca6f10e3d0e57b63aff6e57fe8398f04cef1",
+    "NVIDIA-DLSS.txt": "3027f23ca5a46dd9cb8183fbd522983a86f64d7daac5982912bf9f214671f294",
+    "NVIDIA-Reflex.txt": "ebf83c07fb3b2939908c3795d887afde3161c89a28ba391724efc784ce1bdabe"
+  }
+}

@@ -1,0 +1,126 @@
+--- a/apps/larp/src/main.rs
++++ b/apps/larp/src/main.rs
+@@ -38,6 +38,11 @@
+ 
+ #[derive(Subcommand)]
+ enum Command {
++    /// Check the CUDA XeSS provider and Streamline on the rendering GPU without opening a title.
++    #[cfg(windows)]
++    ClubCheckXess,
++    /// Validate Club's controls with the game's input parser without loading the title.
++    ClubCheckBindings { path: PathBuf },
+     /// Open the shared controls editor without launching the title.
+     Controls {
+         #[arg(long)]
+@@ -189,6 +194,18 @@
+     larp_tracy::wait_for_profiler();
+     let cli = Cli::parse();
+     match cli.command {
++        #[cfg(windows)]
++        Command::ClubCheckXess => {
++            larp_hle::dlssfg::check_xess_cuda().map_err(anyhow::Error::msg)?;
++            println!("GTA6Club XeSS-CUDA ready");
++            Ok(())
++        }
++        Command::ClubCheckBindings { path } => {
++            larp_hle::modules::gameinput::validate_club_bindings(&std::fs::read_to_string(path)?)
++                .map_err(anyhow::Error::msg)?;
++            println!("GTA6Club bindings ready");
++            Ok(())
++        }
+         Command::Controls { bindings } => Ok(larp_hle::settings::controls_menu::open_desktop(bindings)?),
+         Command::Inspect {
+             file,
+--- a/apps/larp/src/run.rs
++++ b/apps/larp/src/run.rs
+@@ -206,6 +206,9 @@
+     // WeatherFix starts its own bounded search for the title image. Load it
+     // once the image and imports are ready, regardless of trainer selection.
+     if let Some(root) = runtime_root {
++        if std::env::var_os("GTA6CLUB_RR_INPUT").is_some_and(|v| v == "1") {
++            load_mod("Club keyboard adapter", &root.join("mods/ViceHook.dll"));
++        }
+         load_mod("WeatherFix", &root.join("mods/WeatherFix.dll"));
+     }
+     // SAFETY: imports are bound; from here on we run title code.
+--- a/crates/larp-gpu/src/dlssfg.rs
++++ b/crates/larp-gpu/src/dlssfg.rs
+@@ -339,9 +339,32 @@
+     ASKED_GENERATOR.load(Relaxed) == 3
+ }
+ 
++/// Verify the same D3D12 adapter and libraries as the title, in a separate process.
++#[cfg(windows)]
++pub fn check_xess_cuda() -> Result<(), String> {
++    use windows::Win32::Graphics::Direct3D::D3D_FEATURE_LEVEL_12_0;
++    use windows::Win32::Graphics::Direct3D12::{D3D12CreateDevice, ID3D12Device};
++    let mut device: Option<ID3D12Device> = None;
++    // SAFETY: create an ordinary host device on the default rendering adapter.
++    unsafe { D3D12CreateDevice(None, D3D_FEATURE_LEVEL_12_0, &mut device) }.map_err(|e| e.to_string())?;
++    let device = device.ok_or("No D3D12 rendering device")?;
++    ask_generator(Some(3));
++    crate::xefg::cuda::init(&device);
++    crate::streamline::init(&device);
++    if !crate::xefg::cuda::via_streamline() {
++        return Err(crate::streamline::status().unwrap_or_else(|| "XeSS-CUDA could not load on this adapter and driver".into()));
++    }
++    Ok(())
++}
++
++fn cuda_required() -> bool {
++    static REQUIRED: std::sync::OnceLock<bool> = std::sync::OnceLock::new();
++    *REQUIRED.get_or_init(|| std::env::var_os("LARP_XESS_CUDA_ONLY").is_some_and(|v| v == "1"))
++}
++
+ /// Only the Intel SDK owns its own swap chain and uses XeLL for pacing.
+ pub(crate) fn xess_sdk_selected() -> bool {
+-    xess_selected() && !crate::xefg::cuda::via_streamline()
++    xess_selected() && !cuda_required() && !crate::xefg::cuda::via_streamline()
+ }
+ 
+ pub(crate) fn xess_enabled() -> bool {
+@@ -418,6 +441,7 @@
+                 Generator::Dlss => available_dlss(),
+                 Generator::Fsr => available_fsr(),
+                 Generator::Xess if crate::xefg::cuda::via_streamline() => Ok(MOST_GENERATED),
++                Generator::Xess if cuda_required() => Err("XeSS-CUDA and Streamline are required".into()),
+                 Generator::Xess => crate::xefg::available(),
+             })
+             .clone();
+--- a/crates/larp-hle/src/modules/gameinput.rs
++++ b/crates/larp-hle/src/modules/gameinput.rs
+@@ -33,6 +33,7 @@
+ 
+ pub(crate) mod menumouse;
+ pub(crate) mod mnk;
++pub use mnk::validate_club_bindings;
+ mod mouse;
+ pub(crate) use mnk::aim_settings;
+ 
+--- a/crates/larp-hle/src/modules/gameinput/mnk.rs
++++ b/crates/larp-hle/src/modules/gameinput/mnk.rs
+@@ -302,6 +302,10 @@
+     })
+ }
+ 
++pub fn validate_club_bindings(file: &str) -> Result<(), String> {
++    parse(file).map(|_| ())
++}
++
+ fn parse(file: &str) -> Result<Bindings, String> {
+     let mut b = Bindings {
+         buttons: Vec::new(), menu_buttons: Vec::new(), axes: Default::default(), sensitivity: 0.045,
+@@ -616,7 +620,12 @@
+     use crate::vehicle::Seat;
+     let seat = if ui == UiMode::None { crate::vehicle::seat() } else { Seat::Unavailable };
+     crate::vehicle::set_input_context(seat, b.auto_center);
+-    let driving = seat == Seat::Driver;
++    // Club's story-mode plugin identifies construction vehicles with the public vehicle natives.
++    // Preserve the global stick/trigger bindings in their driver's seat.
++    static CLUB_INPUT: OnceLock<bool> = OnceLock::new();
++    let driving = seat == Seat::Driver && !(*CLUB_INPUT.get_or_init(||
++        std::env::var_os("GTA6CLUB_RR_INPUT").is_some_and(|v| v == "1"))
++        && std::env::var_os("GTA6CLUB_WORK_VEHICLE_ACTIVE").is_some_and(|v| v == "1"));
+     let flight = seat == Seat::AircraftPilot;
+     let aiming = b.axes[0].iter().copied().any(held);
+     let wants_melee = b.melee && held(1);

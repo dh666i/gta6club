@@ -1,0 +1,75 @@
+{
+  "microsoft.web.webview2.1.0.4370.26.nupkg": {
+    "size": 9829410,
+    "sha256": "1c0dacac84b70109b3fd42f90c53a0ba942abc3a87590d7a4e0ccd86e4a06cf4",
+    "url": "https://api.nuget.org/v3-flatcontainer/microsoft.web.webview2/1.0.4370.26/microsoft.web.webview2.1.0.4370.26.nupkg",
+    "files": {
+      "desktop/Microsoft.Web.WebView2.Core.dll": {
+        "size": 703328,
+        "sha256": "43319abb99f77a74cc7e05c987e8e3dc9029bfd95bb2bbb9eef61c4976998313",
+        "member": "lib/net462/Microsoft.Web.WebView2.Core.dll"
+      },
+      "desktop/Microsoft.Web.WebView2.WinForms.dll": {
+        "size": 38752,
+        "sha256": "ad7fa76950f997368c17e8cc83cbaa2e75f8f9b4e66ad793ced7db82cb66caec",
+        "member": "lib/net462/Microsoft.Web.WebView2.WinForms.dll"
+      },
+      "desktop/WebView2Loader.dll": {
+        "size": 195424,
+        "sha256": "37996d81f0f3a13e93549f74f722fce25d70b00e93e4a470c34b75d7231bfd1d",
+        "member": "runtimes/win-x64/native/WebView2Loader.dll"
+      }
+    }
+  },
+  "ViceHook-0.3.2.zip": {
+    "size": 642082,
+    "sha256": "b8afc0b6759130c00207a39602c1535b7ff3e21768f4b8afcac63ad3743ffaea",
+    "url": "https://api.github.com/repos/0x000NULL/vicehook/releases/assets/837392320",
+    "mirrors": ["https://github.com/0x000NULL/vicehook/releases/download/v0.3.2/ViceHook-0.3.2.zip"],
+    "files": {
+      "desktop/work-input/ViceHook.dll": {
+        "size": 907264,
+        "sha256": "a3baf57ebe495979ee49126096110a0f1bd1db4a056108f329834700ab0981c3",
+        "member": "bin/ViceHook.dll"
+      },
+      ".cache/vicehook/inc/main.h": {
+        "size": 4793,
+        "sha256": "08200921fd35b059db6aecf3a300afdf3345a2b70a48b7fffb7147842cbdd635",
+        "member": "SDK/inc/main.h"
+      },
+      ".cache/vicehook/inc/natives.h": {
+        "size": 913575,
+        "sha256": "7cb57b583bf8d7346476a1cd98f61e49595a4bf7eda73603591cfb7223a8ef43",
+        "member": "SDK/inc/natives.h"
+      },
+      ".cache/vicehook/inc/nativecaller.h": {
+        "size": 1112,
+        "sha256": "431a5ca7898dca8ecf1f62fec8958b78eb2e9825e93a648e83f7ad59682ba127",
+        "member": "SDK/inc/nativecaller.h"
+      },
+      ".cache/vicehook/inc/types.h": {
+        "size": 1187,
+        "sha256": "db03d60ec3b8c81b605d6e690771cf3894438f2f697d94c0d20b7cc57264bb3e",
+        "member": "SDK/inc/types.h"
+      },
+      ".cache/vicehook/lib/ViceHook.lib": {
+        "size": 5712,
+        "sha256": "22b8924097e3ac2c0dab69edd50015bd87c8bebf0672a25b152fde5806db9c55",
+        "member": "SDK/lib/ViceHook.lib"
+      }
+    }
+  },
+  "iroh-1.2.0-py3-none-win_amd64.whl": {
+    "url": "https://files.pythonhosted.org/packages/e2/c0/f0fe409eee4b0afaee56ae9a8cb6a15d2f4d443d1e12ef5529141a7b0a62/iroh-1.2.0-py3-none-win_amd64.whl",
+    "size": 6048862,
+    "sha256": "1eedafeb906f57d4252b69379673b039894e28a35bbb9b54ddfdcae83411cfa5",
+    "group": "build",
+    "files": {
+      "vendor/iroh/iroh_ffi.dll": {
+        "member": "iroh/iroh_ffi.dll",
+        "sha256": "c0764e7da22494a36024b8a4b60ccd275af95cca5304dc0f764fcdd26fd54654",
+        "size": 14806016
+      }
+    }
+  }
+}

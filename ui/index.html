@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; connect-src 'self' https://clown262.github.io/gta6-map-cn/assets/tiles/; img-src 'self' data: blob: https://gta6map.top/assets/tiles/ https://clown262.github.io/gta6-map-cn/assets/tiles/; font-src 'self'; object-src 'none'; base-uri 'none'; frame-src 'none'">
+  <meta name="theme-color" content="#17151e">
+  <title>GTA 6 Club</title>
+  <link rel="icon" href="assets/brand.png">
+  <link rel="stylesheet" href="assets/icons.css"><link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="keymap.css"><link rel="stylesheet" href="controls.css"><link rel="stylesheet" href="workspace.css"><link rel="stylesheet" href="performance.css"><link rel="stylesheet" href="input-tools.css">
+  <link rel="stylesheet" href="world-map.css"><link rel="stylesheet" href="lan.css"><link rel="stylesheet" href="club.css"><link rel="stylesheet" href="studio.css">
+  <link rel="stylesheet" href="glass.css"><link rel="stylesheet" href="players.css">
+  <link rel="stylesheet" href="surface.css"><link rel="stylesheet" href="player-center.css">
+  <link rel="stylesheet" href="liquid-glass.css">
+  <script defer src="surface.js"></script>
+  <script defer src="liquid-glass.js"></script>
+  <script defer src="experience.js"></script>
+  <script defer src="selects.js"></script><script defer src="keymap.js"></script><script defer src="input-tools.js"></script><script defer src="performance.js"></script><script defer src="cache-tools.js"></script><script defer src="tools.js"></script><script defer src="player-actions.js"></script><script defer src="release-notes.js"></script><script defer src="lan.js"></script><script defer src="world-map.js"></script><script defer src="studio.js"></script><script defer src="players.js"></script><script defer src="player-center.js"></script><script defer src="app.js"></script>
+</head>
+<body>
+  <div class="ambient" aria-hidden="true"><span></span></div>
+  <aside class="sidebar">
+    <span class="nav-selection" aria-hidden="true" hidden><club-lens></club-lens></span>
+    <div class="brand"><img class="brand-icon" src="assets/brand.png" width="38" height="38" alt=""><div><b>GTA 6 <em>Club</em></b><div class="brand-credit"><span>迟迟制作</span><small id="version">v0.8.9</small></div></div></div>
+    <nav id="navigation" aria-label="主导航"></nav>
+    <div class="sidebar-footer">
+      <button class="nav-item support-entry" type="button" data-action="supportAuthor" aria-haspopup="dialog"><span class="support-heart" aria-hidden="true">♡</span><span>项目源码</span></button>
+      <button class="nav-item" type="button" data-action="joinGroup" title="在浏览器中打开 QQ 群邀请"><i class="ic i-arrow-up-right" aria-hidden="true"></i><span>点击加入群聊</span></button>
+      <button class="nav-item sidebar-about" type="button" data-page="about"><i class="ic i-info" aria-hidden="true"></i><span>关于与更新</span></button>
+    </div>
+  </aside>
+  <header class="titlebar">
+    <button class="quick-search player-name" data-player="players" title="切换玩家">默认玩家</button>
+    <button class="quick-search" data-studio="search" aria-haspopup="dialog" aria-keyshortcuts="Control+K" title="搜索功能、设置和扩展 (Ctrl + K)"><i class="ic i-magnifying-glass"></i> 搜索 <kbd>Ctrl K</kbd></button>
+    <button type="button" class="quick-search" id="tools-shortcut" title="玩家工具" aria-haspopup="dialog"><i class="ic i-sliders-horizontal"></i> 工具</button>
+    <button class="download-entry" data-action="downloads" aria-haspopup="dialog"><i class="ic i-tray-arrow-down"></i>下载中心</button>
+    <div class="window-actions" role="group" aria-label="窗口">
+      <button type="button" class="win-min" data-window="minimize" title="最小化" aria-label="最小化"></button>
+      <button type="button" id="maximize" class="win-max" data-window="maximize" title="最大化" aria-label="最大化"></button>
+      <button type="button" class="win-close" data-window="close" title="关闭" aria-label="关闭"></button>
+    </div>
+  </header>
+  <div id="loading-line" class="loading-line" aria-hidden="true"></div>
+  <main id="main" data-page="home" tabindex="-1" aria-label="启动器内容">
+    <div class="page warm-start">
+      <section class="dashboard-hero">
+        <div class="cover-frame"><img src="assets/brand.png" alt=""></div>
+        <div class="dashboard-game"><h2>Grand Theft Auto <em>VI</em></h2><p class="game-status" role="status">正在读取本地设置…</p></div>
+      </section>
+    </div>
+  </main>
+  <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+  <dialog id="modal"><div id="modal-body"></div></dialog>
+  <div class="window-edges" aria-hidden="true" hidden>
+    <i data-hit="10"></i><i data-hit="11"></i><i data-hit="12"></i><i data-hit="15"></i>
+    <i data-hit="13"></i><i data-hit="14"></i><i data-hit="16"></i><i data-hit="17"></i>
+  </div>
+</body>
+</html>
+
