@@ -1,4 +1,4 @@
-# GTA 6 Club
+# GTA 6 Club 
 
 **Windows x64 游戏启动器 · 原作者 迟迟 · 基于 v0.8.9 · [GPL-3.0-only](LICENSE)**
 
@@ -6,7 +6,7 @@ GTA 6 Club 把游戏启动、键鼠映射、画质设置、存档备份、缓存
 
 > **给玩家**　这里提供源码。GitHub 的「Download ZIP」下载的是开发文件，解压后无法直接启动游戏。旧版用到的 CNB 下载服务可能停止，届时新装内核、缺失组件和在线更新可能不可用。请先备份存档，保留可用的旧程序和已安装组件。详见[玩家说明](docs/PLAYER-GUIDE.md)。
 
-## 在 Windows 上编译
+## 在 Windows 上从源码编译
 
 准备 64 位 Python、Visual Studio 2022 Build Tools 的「使用 C++ 的桌面开发」及 Windows SDK、.NET Framework 4.8。运行桌面窗口还需要 Microsoft Edge WebView2 Runtime 和 Visual C++ x64 运行库。验证环境为 Windows x64、CPython 3.9.12 和 MSVC 14.44。
 
